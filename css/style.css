@@ -1,3 +1,10 @@
 body{
     font-family: "Roboto", sans-serif;
+    background-color: #F3F3F3;
+}
+.ms-accent-current{
+    color: #ff764d;
+}
+.ms-container-bgc{
+    background-color: white;
 }
